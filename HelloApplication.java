@@ -18,6 +18,6 @@ public class HelloApplication {
 
         server.start();
 
-        System.out.println("Server started on port 8080")
+        System.out.println("Server started on port 8080");
     }
 }
