@@ -5,7 +5,7 @@ FROM eclipse-temurin:17-jdk AS build
 WORKDIR /app
 
 COPY HelloApplication.java .
-
+docker build -t devops-lab:2.0 .
 RUN javac HelloApplication.java
 
 # STAGE 2 - Runtime
